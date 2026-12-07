@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password App - Signup & Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIGNUP -->
+<div class="card" id="signup-card">
+  <h2>Create Account</h2>
+  <p class="sub">Sign up to use the Password App</p>
+  <div class="msg" id="msg"></div>
+  <input id="su-name" placeholder="Full Name">
+  <input id="su-email" placeholder="Email" type="email">
+  <input id="su-pass" placeholder="Password" type="password">
+  <button onclick="signup()">Sign Up</button>
+  <div class="link" onclick="show('login-card')">Already have an account? Login</div>
+</div>
+
+<!-- LOGIN -->
+<div class="card hidden" id="login-card">
+  <h2>Welcome Back</h2>
+  <p class="sub">Login to your account</p>
+  <div class="msg" id="msg2"></div>
+  <input id="li-email" placeholder="Email" type="email">
+  <input id="li-pass" placeholder="Password" type="password">
+  <button onclick="login()">Login</button>
+  <div class="link" onclick="show('signup-card')">No account? Sign up</div>
+</div>
+
+<!-- DASHBOARD / UPDATE PASSWORD -->
+<div class="card hidden" id="dash-card">
+  <h2>Dashboard</h2>
+  <p class="sub">You are logged in</p>
+  <div class="user-box" id="user-info"></div>
+  <h3>Update Password</h3>
+  <div class="msg" id="msg3"></div>
+  <input id="up-current" placeholder="Current Password" type="password">
+  <input id="up-new" placeholder="New Password" type="password">
+  <button onclick="updatePassword()">Update Password</button>
+  <button class="secondary" onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
